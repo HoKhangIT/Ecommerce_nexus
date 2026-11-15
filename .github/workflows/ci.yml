@@ -23,3 +23,6 @@ jobs:
 
       - name: Compile and Run Unit Tests
         run: mvn clean test
+        env:
+          # Non-production key used only to start the Spring context in CI.
+          JWT_SECRET: MDEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3ODlhYmNkZWY=
